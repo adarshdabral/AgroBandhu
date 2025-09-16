@@ -1,0 +1,6 @@
+Tree,Crop,Region,SoilType,Climate,YieldTree,YieldCrop,IntercropYield,LER,Compatibility,CompatibilityScore,YieldOutcome,EcologicalBenefit,TestedPair
+Mango,Turmeric,Dehradun,Loamy,Temperate,5.2,3.1,8.6,1.25,Yes,91.2,15.3,"Pest resistance, better soil nitrogen",Yes
+Guava,Spinach,Almora,Sandy Loam,Sub-Tropical,3.8,1.2,4.5,1.18,Yes,83.5,11.0,Soil moisture retention,Yes
+Litchi,Soybean,Nainital,Clayey,Temperate,4.0,2.5,5.6,1.05,Yes,74.0,6.5,Nitrogen fixing,Yes
+Amla,Maize,Pauri,Loamy,Sub-Tropical,3.2,4.2,6.5,0.95,No,48.0,-5.2,Not beneficial,Yes
+Walnut,Tomato,Chamoli,Sandy,Temperate,2.1,2.0,3.4,0.9,No,38.5,-8.0,"Light competition, pest issues",Yes
